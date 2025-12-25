@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trainer Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Trainer Management</h1>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="subject.html">Subjects</a>
+  </nav>
+
+  <h2>Add Trainer</h2>
+  <form id="addTrainerForm">
+    <input type="text" id="trainerId" placeholder="Trainer ID" required>
+    <input type="text" id="trainerName" placeholder="Trainer Name" required>
+    <input type="text" id="trainerSubject" placeholder="Subject Name" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <h2>All Trainers</h2>
+  <div id="trainerList"></div>
+
+  <h2>Find Trainer by ID</h2>
+  <input type="text" id="searchTrainerId" placeholder="Enter ID">
+  <button onclick="getTrainerById()">Search</button>
+  <div id="trainerById"></div>
+
+  <h2>Find Trainers by Subject</h2>
+  <input type="text" id="searchTrainerSubject" placeholder="Enter Subject">
+  <button onclick="getTrainersBySubject()">Search</button>
+  <div id="trainersBySubject"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

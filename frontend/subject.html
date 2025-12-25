@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subject Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Subject Management</h1>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="trainer.html">Trainers</a>
+  </nav>
+
+  <h2>Add Subject</h2>
+  <form id="addSubjectForm">
+    <input type="text" id="subjectName" placeholder="Subject Name" required>
+    <input type="text" id="subjectDescription" placeholder="Description" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <h2>All Subjects</h2>
+  <div id="subjectList"></div>
+
+  <h2>Find Subject & Trainers</h2>
+  <input type="text" id="subjectId" placeholder="Enter Subject ID">
+  <button onclick="getSubjectWithTrainers()">Search</button>
+  <div id="subjectWithTrainers"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
